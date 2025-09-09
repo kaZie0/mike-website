@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet the Founder - Mike.ai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0F0F0F;
+            color: #FFFFFF;
+        }
+        .glass-card {
+            background: rgba(15, 15, 15, 0.5);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #007AFF 0%, #8A2BE2 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <div class="max-w-4xl mx-auto px-4 py-20">
+        <div class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 gradient-text">Meet the Founder</h1>
+            <p class="text-xl text-gray-400">The story behind Mike.ai</p>
+        </div>
+
+        <div class="glass-card rounded-xl p-8 mb-16" data-aos="fade-up">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="w-48 h-48 rounded-full overflow-hidden">
+                    <img src="assets/images/thefounder.png" alt="Keshav Malik" class="w-full h-full object-cover">
+                </div>
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl font-bold mb-2">Keshav Malik</h2>
+                    <p class="text-gray-400 mb-4">12th Grade | Built an AI Receptionist. Failed Computer Science.</p>
+                    <div class="mt-4 space-y-2">
+                        <p class="text-gray-300"><i data-feather="phone" class="w-4 h-4 inline mr-2"></i> +91 9310296802</p>
+                        <p class="text-gray-300"><i data-feather="mail" class="w-4 h-4 inline mr-2"></i> keshavmalik1711@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="space-y-16">
+            <div class="glass-card rounded-xl p-8" data-aos="fade-up">
+                <h3 class="text-2xl font-bold mb-4 gradient-text">My Story</h3>
+                <p class="text-lg mb-4">I was supposed to be studying for my mid-sem exams.</p>
+                <p class="text-lg mb-4">Instead, I built an AI named Mike that answers calls, books leads, and texts clients better than I text my friends back.</p>
+                <p class="text-lg mb-4">And somehow... I failed CS.</p>
+                <p class="text-lg">Proof that school doesn't measure skill? Mike.</p>
+            </div>
+
+            <div class="glass-card rounded-xl p-8" data-aos="fade-up">
+                <h3 class="text-2xl font-bold mb-4 gradient-text">When I'm Not Coding</h3>
+                <ul class="list-disc pl-6 space-y-2">
+                    <li>Dying to Dark Souls bosses (I will not stop)</li>
+                    <li>Playing golf with a questionable drive</li>
+                    <li>Dreaming about 15,000 clients and a house in Howth overlooking Dublin Bay</li>
+                    <li>Wondering why my teachers don't accept I built a full-stack AI as a final project</li>
+                    <li>Running on Monster, denial, and the confidence of someone who fixed a Supabase error while half-asleep</li>
+                </ul>
+            </div>
+
+            <div class="glass-card rounded-xl p-8" data-aos="fade-up">
+                <h3 class="text-2xl font-bold mb-4 gradient-text">Built With</h3>
+                <p class="text-lg">Node.js, GPT-4o-mini, Twilio, Supabase</p>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <a href="index.html" class="inline-block bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold py-3 px-8 rounded-lg transition-all hover:scale-105">
+                ← Back to Mike.ai
+            </a>
+        </div>
+    </div>
+
+    <script>
+        AOS.init();
+        feather.replace();
+    </script>
+</body>
+</html>

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mike.ai - Your AI Receptionist</title>
+    <meta name="description" content="Mike.ai is your 24/7 AI receptionist for HVAC, plumbing, and repair services. Never miss a call again. $150/month. No contracts.">
+    <meta property="og:title" content="Mike.ai - Your AI Receptionist">
+    <meta property="og:description" content="Mike.ai is your 24/7 AI receptionist for HVAC, plumbing, and repair services. Never miss a call again. $150/month. No contracts.">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630?text=Mike.ai+AI+Receptionist">
+    <meta property="og:url" content="https://mike.ai">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="/favicon.ico" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- AOS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Feather Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+    <!-- Vanta.js (Globe Background) -->
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0F0F0F;
+            color: #FFFFFF;
+        }
+        .glass-card {
+            background: rgba(15, 15, 15, 0.5);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #007AFF 0%, #8A2BE2 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(0, 122, 255, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(0, 122, 255, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 122, 255, 0); }
+        }
+        .hover-glow:hover {
+            box-shadow: 0 0 15px rgba(0, 122, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black bg-opacity-80 backdrop-filter backdrop-blur-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-white text-xl font-bold gradient-text">Mike.ai</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#how-it-works" class="text-gray-300 hover:text-white transition">How It Works</a>
+                    <a href="#demo" class="text-gray-300 hover:text-white transition">Demo</a>
+                    <a href="#dashboard" class="text-gray-300 hover:text-white transition">Dashboard</a>
+                    <a href="#pricing" class="text-gray-300 hover:text-white transition">Pricing</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-gray-300 hover:text-white focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-32 pb-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                        Meet Mike. Your AI receptionist — <span class="gradient-text">always awake, never misses a call.</span>
+                    </h1>
+                    <p class="text-xl text-gray-300 mb-8">
+                        Perfect for HVAC, plumbing, and repair services. $150/month. No contracts.
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="#pricing" class="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold py-3 px-8 rounded-lg transition-all hover:scale-105 hover-glow">
+                            Get Mike →
+                        </a>
+                        <a href="#demo" class="border border-gray-700 hover:border-gray-600 text-white font-semibold py-3 px-8 rounded-lg transition-all hover:scale-105">
+                            Hear Demo
+                        </a>
+                    </div>
+                </div>
+                <div data-aos="fade-left" class="relative flex justify-center">
+                    <div class="relative w-64 h-64 md:w-80 md:h-80">
+                        <div class="absolute inset-0 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full opacity-20 blur-xl"></div>
+                        <img src="https://via.placeholder.com/300x300?text=Mike+AI" alt="Mike AI Avatar" class="relative z-10 w-full h-full object-contain rounded-full pulse">
+                    </div>
+                    <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 glass-card px-4 py-2 rounded-full">
+                        <p class="text-sm">"Hi, I'm Mike. How can I help?"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-black to-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16" data-aos="fade-up">How Mike Works</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-xl transition-all hover:scale-105" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-blue-900 bg-opacity-30 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="phone-incoming" class="w-8 h-8 text-blue-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Call Comes In</h3>
+                    <p class="text-gray-300">Mike answers instantly — even at 2 AM.</p>
+                </div>
+                <div class="glass-card p-8 rounded-xl transition-all hover:scale-105" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-purple-900 bg-opacity-30 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="cpu" class="w-8 h-8 text-purple-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">AI Collects Info</h3>
+                    <p class="text-gray-300">Name, address, issue, callback time.</p>
+                </div>
+                <div class="glass-card p-8 rounded-xl transition-all hover:scale-105" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-blue-900 bg-opacity-30 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="smartphone" class="w-8 h-8 text-blue-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">You Get the Lead</h3>
+                    <p class="text-gray-300">SMS alert + stored in dashboard.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Demo -->
+    <section id="demo" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">Hear Mike in Action</h2>
+            <div class="glass-card p-8 rounded-xl" data-aos="fade-up">
+                <div class="flex items-center justify-center mb-8">
+                    <div class="w-20 h-20 bg-blue-900 bg-opacity-20 rounded-full flex items-center justify-center">
+                        <i data-feather="mic" class="w-8 h-8 text-blue-400"></i>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg p-6 mb-8">
+                    <div class="flex items-start mb-4">
+                        <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center mr-3">
+                            <i data-feather="user" class="w-4 h-4 text-white"></i>
+                        </div>
+                        <div class="bg-gray-700 px-4 py-2 rounded-lg">
+                            <p class="text-white">"Hi, I need help with my AC."</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center mr-3">
+                            <i data-feather="cpu" class="w-4 h-4 text-white"></i>
+                        </div>
+                        <div class="bg-gray-700 px-4 py-2 rounded-lg">
+                            <p class="text-white">"Sure, I can help. What's your name?"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="tel:+18507864758" class="inline-block bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold py-3 px-8 rounded-lg transition-all hover:scale-105 hover-glow">
+                        Try a Live Call →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview -->
+    <section id="dashboard" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-gray-900 to-black">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">Your Lead Dashboard</h2>
+            <div class="glass-card p-8 rounded-xl max-w-4xl mx-auto" data-aos="fade-up">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-gray-800 p-4 rounded-lg">
+                        <p class="text-gray-400 text-sm">Today's Leads</p>
+                        <p class="text-2xl font-bold">3</p>
+                    </div>
+                    <div class="bg-gray-800 p-4 rounded-lg">
+                        <p class="text-gray-400 text-sm">Missed Calls Saved</p>
+                        <p class="text-2xl font-bold">7</p>
+                    </div>
+                    <div class="bg-gray-800 p-4 rounded-lg">
+                        <p class="text-gray-400 text-sm">Status</p>
+                        <p class="text-green-400 font-semibold">All clients covered 24/7</p>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <h3 class="text-lg font-semibold mb-4">Last Lead</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center mr-4">
+                                <i data-feather="user" class="w-5 h-5 text-white"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium">John — AC repair</p>
+                                <p class="text-sm text-gray-400">123 Main St — 5 PM</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-purple-500 rounded-full flex items-center justify-center mr-4">
+                                <i data-feather="user" class="w-5 h-5 text-white"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium">Sarah — Leaky faucet</p>
+                                <p class="text-sm text-gray-400">456 Oak Ave — 9 AM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12" data-aos="fade-up">Simple Pricing</h2>
+            <div class="glass-card p-8 rounded-xl" data-aos="fade-up">
+                <div class="text-center mb-8">
+                    <p class="text-5xl font-bold mb-2">$150<span class="text-xl text-gray-400">/month</span></p>
+                    <p class="text-gray-400">No contracts. Cancel anytime.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4">What's Included</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2 mt-0.5"></i>
+                                <span>24/7 call answering</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2 mt-0.5"></i>
+                                <span>Instant SMS alerts</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2 mt-0.5"></i>
+                                <span>Lead dashboard</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2 mt-0.5"></i>
+                                <span>Press 1 to transfer</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4">Requirements</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2 mt-0.5"></i>
+                                <span>Twilio number ($1/month)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2 mt-0.5"></i>
+                                <span>No website needed</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="w-5 h-5 text-green-500 mr-2 mt-0.5"></i>
+                                <span>5-minute setup</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="meet-the-founder.html" class="inline-block bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold py-3 px-8 rounded-lg transition-all hover:scale-105 hover-glow">
+                        Start Free 3-Day Trial
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Never Miss a Lead Again?</h2>
+            <p class="text-xl text-gray-300 mb-8">Contact us with any questions or to get started today.</p>
+            <div class="flex justify-center">
+                <a href="meet-the-founder.html" class="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold py-3 px-8 rounded-lg transition-all hover:scale-105 hover-glow">
+                    Meet the Founder
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-4 sm:px-6 lg:px-8 bg-black">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 gradient-text">Mike.ai</h3>
+                    <p class="text-gray-400">Your 24/7 AI receptionist for service businesses.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Product</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#how-it-works" class="text-gray-400 hover:text-white transition">How It Works</a></li>
+                        <li><a href="#demo" class="text-gray-400 hover:text-white transition">Demo</a></li>
+                        <li><a href="#pricing" class="text-gray-400 hover:text-white transition">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">About</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Privacy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Terms</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="https://twitter.com" class="text-gray-400 hover:text-white transition"><i data-feather="twitter"></i></a>
+                        <a href="https://linkedin.com" class="text-gray-400 hover:text-white transition"><i data-feather="linkedin"></i></a>
+                        <a href="mailto:keshavmalik1711@gmail.com" class="text-gray-400 hover:text-white transition"><i data-feather="mail"></i></a>
+                    </div>
+                    <p class="text-gray-400 mt-4">Powered by Twilio, OpenAI, Supabase</p>
+                    <a href="meet-the-founder.html" class="text-blue-400 hover:text-blue-300 text-sm mt-2 inline-block">Meet the Founder</a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500">
+                <p>© 2025 EchoReception Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({ duration: 800, once: true });
+        feather.replace();
+
+        // Vanta Globe Background
+        VANTA.GLOBE({
+            el: "#hero",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x3a86ff,
+            backgroundColor: 0x0f0f0f,
+            size: 0.8
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Confirm dialogs for call/email
+        document.querySelectorAll('[href^="tel:"]').forEach(button => {
+            button.addEventListener('click', function(e) {
+                if (!confirm('Call +1-850-786-4758 now?')) e.preventDefault();
+            });
+        });
+
+        document.querySelectorAll('[href^="mailto:"]').forEach(button => {
+            button.addEventListener('click', function(e) {
+                if (!confirm('Email keshavmalik1711@gmail.com now?')) e.preventDefault();
+            });
+        });
+    </script>
+</body>
+</html>
